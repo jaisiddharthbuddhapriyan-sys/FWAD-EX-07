@@ -50,7 +50,8 @@ Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## OUTPUT
 
-![Uploading Smart Draw Studio Footer Update.png…]()
+<img width="1725" height="870" alt="Smart Draw Studio Footer Update" src="https://github.com/user-attachments/assets/ecc8ab70-6617-4e6c-bc4f-af61bc57f466" />
+
 
 
 ## RESULT
